@@ -1,0 +1,43 @@
+
+def chatbot():
+
+    print("Welcome! I am a simple chatbot.")
+    print("You can chat with me.")
+    print("Type 'bye' to exit.")
+
+    while True:
+
+        user = input("\nYou: ").lower().strip()
+
+        if user == "hello" or user == "hi":
+            print("Bot: Hello! How can I help you?")
+
+        elif user == "how are you?":
+            print("Bot: I'm doing great! How about you?")
+
+        elif user == "im good" or user == "i'm good":
+            print("Bot: Glad to hear!")
+
+        elif user == "what is your name":
+            print("Bot: My name is Python Chatbot.")
+
+        elif user == "what can you do":
+            print("Bot: I can chat with you using simple replies.")
+
+        elif user == "thank you" or user == "thanks":
+            print("Bot: You're welcome!")
+
+        elif user == "good morning":
+            print("Bot: Good morning! Have a nice day!")
+
+        elif user == "good night":
+            print("Bot: Good night! Take care!")
+
+        elif user == "bye":
+            print("Bot: Goodbye! Have a nice day!")
+            break
+
+        else:
+            print("Bot: Sorry, I don't understand that.")
+
+chatbot()
