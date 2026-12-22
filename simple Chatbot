@@ -12,7 +12,7 @@ def chatbot():
         if user == "hello" or user == "hi":
             print("Bot: Hello! How can I help you?")
 
-        elif user == "how are you?":
+        elif user == "how are you" or user == "how are you?":
             print("Bot: I'm doing great! How about you?")
 
         elif user == "im good" or user == "i'm good":
